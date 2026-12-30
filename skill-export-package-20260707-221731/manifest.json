@@ -1,0 +1,7 @@
+{
+  "package": "skill-export-package-20260707-221731",
+  "created": "2026-12-30T21:31:29+00:00",
+  "source": "/data/user/skills",
+  "skills": 60,
+  "list": ["agent-browser", "algorithmic-art", "brainstorming", "brand-guidelines", "byted-seedance-video-generate", "byted-seedream-image-generate", "canvas-design", "chart-visualization", "claude-council", "compliance-checker", "consulting-analysis", "data-analysis", "defuddle", "divergence", "doc-coauthoring", "doc-page", "executing-plans", "figma", "frontend-design", "frontend-skill", "git-commit", "hook-analyzer-skill", "humanizer", "internal-comms", "json-canvas", "knowledge-capture", "llm-council", "local-asr", "local-computer-use", "local-realtime-translator", "local-txt2img", "mcp-builder", "meeting-intelligence", "napkin", "notebooklm", "notion-cli", "obsidian-bases", "obsidian-cli", "obsidian-markdown", "ppt-page", "progress-tracker", "report-generator-skill", "research-documentation", "screenshot", "security-best-practices", "seguranca-pre-instalacao", "skill_agent_freehire-search", "skill_agent_jobbank-search", "skill_agent_jobdanmark-search", "skill_agent_jobindex-search", "skill_agent_jobnet-search", "skill_agent_linkedin-search", "slides", "spec-to-implementation", "supplier-processor", "taste-filter", "theme-factory", "web-artifacts-builder", "webapp-testing", "writing-plans"]
+}
